@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MAJJI JEEVAN SAI — Full-Stack Developer Portfolio">
+    <meta property="og:title" content="MAJJI JEEVAN SAI | Developer Portfolio">
+    <meta property="og:description"
+        content="Full-Stack Developer — building systems that are fast, thoughtful, and engineered to scale.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0a0a0f">
+    <title>MAJJI JEEVAN SAI | Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Favicon (terminal emoji) -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Ambient Background -->
+    <div class="ambient-bg">
+        <div class="spotlight"></div>
+        <div class="spotlight spotlight-2"></div>
+        <div class="grain-overlay"></div>
+    </div>
+
+    <!-- Floating Particles (subtle) -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Loader Container -->
+    <div class="loader-container" id="loader-container">
+
+        <!-- Terminal Window -->
+        <div class="terminal" id="terminal">
+            <!-- Glow Ring (appears on success) -->
+            <div class="glow-ring" id="glow-ring"></div>
+
+            <!-- Title Bar -->
+            <div class="terminal-titlebar">
+                <div class="terminal-buttons">
+                    <span class="btn btn-close"></span>
+                    <span class="btn btn-minimize"></span>
+                    <span class="btn btn-maximize"></span>
+                </div>
+                <div class="terminal-title">
+                    <span class="title-icon">⚡</span>
+                    <span id="title-text">Terminal</span>
+                    <span class="title-login" id="title-login"></span>
+                </div>
+                <div class="terminal-buttons-spacer"></div>
+            </div>
+
+            <!-- Terminal Body -->
+            <div class="terminal-body">
+                <div class="terminal-lines" id="terminal-lines">
+                    <!-- Line 1: Welcome -->
+                    <div class="t-line" id="line-welcome">
+                        <span class="line-prefix comment">// welcome to my portfolio</span>
+                    </div>
+
+                    <!-- Line 2: Command -->
+                    <div class="t-line hidden" id="line-cmd">
+                        <span class="prompt">❯</span>
+                        <span class="cmd-text" id="cmd-text"></span>
+                        <span class="cursor" id="cursor-main">▎</span>
+                    </div>
+
+                    <!-- Line 3: Blank spacer -->
+                    <div class="t-line hidden t-line-spacer" id="line-spacer"></div>
+
+                    <!-- Line 4: Resolving -->
+                    <div class="t-line hidden" id="line-resolving">
+                        <span class="line-prefix info">info</span>
+                        <span class="output-text dim" id="resolving-text"></span>
+                    </div>
+
+                    <!-- Line 5: Progress bar -->
+                    <div class="t-line hidden" id="line-progress">
+                        <div class="progress-track">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <span class="progress-pct" id="progress-pct">0%</span>
+                    </div>
+
+                    <!-- Line 6: Packages installed -->
+                    <div class="t-line hidden" id="line-packages">
+                        <span class="line-prefix success">✓</span>
+                        <span class="output-text dim" id="packages-text"></span>
+                    </div>
+
+                    <!-- Line 7: Skills loaded -->
+                    <div class="t-line hidden" id="line-skills">
+                        <span class="line-prefix success">✓</span>
+                        <span class="output-text dim">Skills loaded:</span>
+                    </div>
+
+                    <!-- Line 8: Skill badges -->
+                    <div class="t-line hidden" id="line-badges">
+                        <div class="skill-badges" id="skill-badges"></div>
+                    </div>
+
+                    <!-- Line 9: Blank spacer -->
+                    <div class="t-line hidden t-line-spacer" id="line-spacer-2"></div>
+
+                    <!-- Line 10: Success message -->
+                    <div class="t-line hidden" id="line-success">
+                        <span class="success-badge" id="success-badge">
+                            <span class="success-icon">🚀</span>
+                            <span class="success-msg">Portfolio ready — launching</span>
+                        </span>
+                    </div>
+
+                    <!-- Line 11: Name reveal -->
+                    <div class="t-line hidden" id="line-name">
+                        <div class="name-reveal" id="name-reveal">
+                            <span class="name-text">MAJJI JEEVAN SAI</span>
+                            <span class="name-role">Full-Stack Developer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wave loader (during progress) -->
+                <div class="wave-loader hidden" id="wave-loader">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Subtitle below terminal -->
+        <div class="loader-subtitle hidden" id="loader-subtitle">
+            <span>engineered with precision</span>
+        </div>
+
+        <!-- Skip Intro -->
+        <button class="skip-btn" id="skip-btn">Skip Intro</button>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
