@@ -44,17 +44,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ─── CONFIGURATION ──────────────────────────
     const CONFIG = {
-        name: 'MAJJI JEEVAN SAI',
-        command: 'npx create-portfolio@latest --name "MAJJI JEEVAN SAI"',
+        name: 'YOUR NAME',
+        command: 'npx create-awesome-project@latest',
         resolveMsg: 'Resolving packages...',
         packagesMsg: 'Installed 47 packages in 2.1s',
         skills: [
             { icon: '⚛', name: 'React' },
-            { icon: '🟢', name: 'Node.js' },
-            { icon: '🐍', name: 'Python' },
             { icon: '📘', name: 'TypeScript' },
-            { icon: '🧠', name: 'DSA' },
-            { icon: '☁️', name: 'AWS' },
+            { icon: '🎨', name: 'Tailwind' },
+            { icon: '⚡', name: 'Vite' },
+            { icon: '🚀', name: 'Next.js' },
+            { icon: '📦', name: 'NPM' },
         ],
         speed: {
             type: 32,           // ms per char (fast, confident typing)

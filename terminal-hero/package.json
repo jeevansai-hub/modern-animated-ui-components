@@ -1,0 +1,44 @@
+{
+  "name": "@yourname/terminal-hero",
+  "version": "1.0.0",
+  "description": "A premium, realistic terminal animation hero component for developer portfolios.",
+  "main": "index.js",
+  "module": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "TerminalHero.tsx",
+    "TerminalHero.css",
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "terminal",
+    "loader",
+    "animation",
+    "hero",
+    "portfolio",
+    "ui-component",
+    "glassmorphism"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/terminal-hero"
+  }
+}
